@@ -5,6 +5,18 @@ layout: single
 classes: wide
 ---
 
+- **Genovese D.**, Ploner P., Scardapane S., Giagu S., Aarrestad T. K. (2026).  
+  *Local Diagnostics of Learned Event Representations for Anomaly Detection at the HL-LHC.*  
+  arXiv preprint arXiv:2610.13437 (Submitted to SciPost).  
+  > Evaluation of supervised and self-supervised neural embeddings on the 750-million-event COLLIDE-2V dataset for autoencoder-based anomaly detection under High-Luminosity LHC conditions, with local diagnostics to recover physical interpretability of the learned representations.  
+  [Download Paper (PDF)](https://arxiv.org/pdf/2610.13437)
+
+- Fontanari T. V., Rulli M. E., Alvetreti F., **Genovese D.**, Scardapane S. (2026).  
+  *LRCC: Generalizing Low-Rank Compression with Conditional Computation.*  
+  arXiv preprint arXiv:2610.08858.  
+  > Low-Rank Conditional Computation (LRCC): lightweight per-block routers select among nested low-rank paths, adding token-dependent compute to compressed pretrained LLMs (Llama, Qwen).  
+  [Download Paper (PDF)](https://arxiv.org/pdf/2610.08858)
+
 - Capriotti S., **Genovese D.**, Devoto A., Badreshany K., Braekmans D., Mignardi S., Scardapane S., Medeghini L. (2026).  
   *Comparative evaluation of CNN and ViT architectures for the petrographic classification of Levantine ceramic micrographs.*  
   ACTA IMEKO, 15(3).  
